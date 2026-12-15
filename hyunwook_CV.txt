@@ -51,6 +51,7 @@
 \titleformat{\section}{
   \vspace{-2pt}\scshape\raggedright\Large
 }{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
+\titlespacing*{\section}{0pt}{2.6ex plus 1ex minus .2ex}{2.3ex plus .2ex}
 % ensure that generate pdf is machine readable/ATS parsable
 \pdfgentounicode=1
 
@@ -113,13 +114,13 @@ My current research focuses on building video world models that are grounded, pe
   \cvitemstart
     \cvitem{Mentors: \href{https://henzler.github.io/}{Philipp Henzler} and \href{https://jasonyzhang.com/}{Jason Y. Zhang}.}
   \cvitemend
-\vspace{0.5em}
+\vspace{0.2em}
   \cvheading
     {NAVER AI Lab}{}
     {Research Scientist Intern}{Jul 2026 – Nov 2026}
   \cvitemstart
     \cvitem{Mentors: \href{https://sangdooyun.github.io/}{Sangdoo Yun} and \href{https://dongyoonhan.github.io/}{Dongyoon Han}.}
-    \cvitem{Developed efficient autoregressive video/world generation methods for real-time world simulation, leading to \textit{Speculative Forcing for Efficient Autoregressive Video Generation} (ICLR 2027 Submission).}
+    \cvitem{Developed efficient autoregressive video/world generation methods for real-time world simulation, leading to \textit{Speculative Forcing for Efficient Autoregressive Video Generation} (ICLR 2027 Submission) and \textit{Seoul Drive Model} (CVPR 2027 Submission).}
   \cvitemend
 \cvheadingend
 
@@ -129,7 +130,7 @@ My current research focuses on building video world models that are grounded, pe
     {Korea Advanced Institute of Science and Technology (KAIST)}{Advisor: Seungryong Kim}
     {M.S/Ph.D Integrated Student in Artificial Intelligence}{Mar 2026-}
   \cvitemend
-\vspace{0.5em}
+\vspace{-0.2em}
 \cvheadingstart
   \cvheading
     {Korea University}{}
@@ -154,7 +155,7 @@ My current research focuses on building video world models that are grounded, pe
 
 \cvpub{Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds}
   {\textbf{Hyunwook Choi}\textsuperscript{*}, Jungho Lee\textsuperscript{*}, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim,\\ \small Dongyoon Han, Sangdoo Yun}
-  {\textit{arXiv preprint} \href{https://seoul-drive-model.github.io/}{[Project Page]} \href{https://arxiv.org/abs/2612.11222}{[Paper]}}
+  {\textit{CVPR 2027 Submission} \href{https://seoul-drive-model.github.io/}{[Project Page]} \href{https://arxiv.org/abs/2612.11222}{[Paper]}}
 
 \cvpub{Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky}
   {Geon Yeong Park, Gayoung Lee, Jungho Lee, Minhyeok Heo, Minkyung Kwon, \textbf{Hyunwook Choi}, Junho Kim,\\ \small Jong Chul Ye, Sujung Kim, Jin-Hwa Kim}
