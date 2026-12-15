@@ -12,7 +12,7 @@
 \usepackage[usenames,dvipsnames]{color}
 \usepackage{verbatim}
 \usepackage{enumitem}
-\usepackage[hidelinks]{hyperref}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=blue]{hyperref}
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
@@ -71,14 +71,17 @@
 
 \newcommand{\cvheadingstart}{\begin{itemize}[leftmargin=0in, label={}]}
 \newcommand{\cvheadingend}{\end{itemize}}
-\newcommand{\cvitemstart}{\begin{itemize}\justifying}
+\newcommand{\cvitemstart}{\begin{itemize}[itemsep=0pt,parsep=1pt]\justifying}
 \newcommand{\cvitemend}{\end{itemize}\vspace{-5pt}}
 
-\newcommand{\cvskill}[2]{
-  \textcolor{black}{\textbf{#1}}\hfill
-  \foreach \x in {1,...,5}{%
-    \space{\ifnumgreater{\x}{#2}{\color{black!80!white!20}}{\color{black}}\faSquare}}\par%
-  \vspace{-2pt}
+% one publication: title, authors (use \\ \small to break a long author list), venue + links
+\newcommand{\cvpub}[3]{
+\cvheadingstart
+  \cvheading{#1}{}{#2}{}
+
+  #3
+\cvheadingend
+\vspace{-9pt}
 }
 
 \renewcommand\labelitemii{$\vcenter{\hbox{\footnotesize$\bullet$}}$}
@@ -89,40 +92,52 @@
 \begin{center}
   \textbf{\LARGE\scshape HyunWook CHOI} \\
   \vspace{1pt}\small
-  \href{enrue1894@korea.ac.kr}{hyunwook@kaist.ac.kr}
+  \href{mailto:hyunwook@kaist.ac.kr}{hyunwook@kaist.ac.kr}
   $\ \diamond\ $
-  \href{https://github.com/Eenrue/}{GitHub}
+  \href{https://eenrue.github.io/}{Homepage}
   $\ \diamond\ $
   \href{https://www.linkedin.com/in/hyun-wook-choi/}{LinkedIn}
 \end{center}
 
 \section{Research Interests}
-My research interests lie in computer vision and machine learning, with a focus on developing practical and efficient solutions for understanding and modeling the visual world. My current research focuses on the following topics:
-\cvitemstart
-    \cvitem{World Models}
-    \cvitem{Video, 4D Generation}
-    \cvitem{Auto-Regressive Video Generation}
-\cvitemend
-\vspace{0.5em}
-I am particularly interested in leveraging structural priors from 3D and 4D representations, as well as auto-regressive generation paradigms, to construct conditional world models that can effectively capture the real world we live in.
+I'm an M.S./Ph.D. student in Artificial Intelligence at KAIST AI, advised by Professor Seungryong Kim at \href{https://cvlab.kaist.ac.kr/}{KAIST CVLAB}. My research lies in computer vision, with a focus on World Models, Auto-Regressive Video Generation, and Efficient Video Generation, aiming toward efficient and real-time world simulation.
 
+\vspace{0.5em}
+My current research focuses on building video world models that are grounded, persistent, embodied, efficient, and agentic. My recent work includes \textbf{real-world grounded world modeling} (\textit{e.g.}, \textbf{Seoul World Model}, \textbf{Seoul World Model 2}, \textbf{Seoul Drive Model}), \textbf{persistent world modeling} for maintaining world states beyond the current view (\textit{e.g.}, \textbf{World Observer}), \textbf{egocentric and multi-agent world modeling} for AR/VR (\textit{e.g.}, \textbf{ME-World}), \textbf{efficient autoregressive generation} for real-time simulation (\textit{e.g.}, \textbf{Speculative Forcing}), and \textbf{agentic world models} (\textit{e.g.}, \textbf{Seoul World Model 2}, \textbf{Seoul Drive Model}).
+
+\section{Work Experience}
+\cvheadingstart
+  \cvheading
+    {Google Research}{}
+    {Student Researcher}{Jan 2027 – Jun 2027 (Expected)}
+  \cvitemstart
+    \cvitem{Mentors: \href{https://henzler.github.io/}{Philipp Henzler} and \href{https://jasonyzhang.com/}{Jason Y. Zhang}.}
+  \cvitemend
+\vspace{0.5em}
+  \cvheading
+    {NAVER AI Lab}{}
+    {Research Scientist Intern}{Jul 2026 – Nov 2026}
+  \cvitemstart
+    \cvitem{Mentors: \href{https://sangdooyun.github.io/}{Sangdoo Yun} and \href{https://dongyoonhan.github.io/}{Dongyoon Han}.}
+    \cvitem{Developed efficient autoregressive video/world generation methods for real-time world simulation, leading to \textit{Speculative Forcing for Efficient Autoregressive Video Generation} (ICLR 2027 Submission).}
+  \cvitemend
+\cvheadingend
 
 \section{Education}
 \cvheadingstart
   \cvheading
     {Korea Advanced Institute of Science and Technology (KAIST)}{Advisor: Seungryong Kim}
-    {M.S/Ph.D Integrated Student in Artificial Intelligence}{Feb 2026-}
+    {M.S/Ph.D Integrated Student in Artificial Intelligence}{Mar 2026-}
   \cvitemend
 \vspace{0.5em}
 \cvheadingstart
   \cvheading
     {Korea University}{}
-    {B.S in Cyber Defence (GPA: 4.33/4.5, \textbf{ranked 1st)}}{May 2022-Feb 2026}
+    {B.S in Cyber Defence (GPA: 4.33/4.5, \textbf{ranked 1st)}}{Mar 2022-Feb 2026}
   \cvitemstart
     \cvitem{Full-funded Scholarship}
     \cvitem{Vice President of Cyber Defence}
   \cvitemend
-    
 \cvheadingend
 
 \section{Research Experience}
@@ -137,96 +152,60 @@ I am particularly interested in leveraging structural priors from 3D and 4D repr
 
 \section{Publications}
 
+\cvpub{Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds}
+  {\textbf{Hyunwook Choi}\textsuperscript{*}, Jungho Lee\textsuperscript{*}, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim,\\ \small Dongyoon Han, Sangdoo Yun}
+  {\textit{arXiv preprint} \href{https://seoul-drive-model.github.io/}{[Project Page]} \href{https://arxiv.org/abs/2612.11222}{[Paper]}}
+
+\cvpub{Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky}
+  {Geon Yeong Park, Gayoung Lee, Jungho Lee, Minhyeok Heo, Minkyung Kwon, \textbf{Hyunwook Choi}, Junho Kim,\\ \small Jong Chul Ye, Sujung Kim, Jin-Hwa Kim}
+  {\textit{arXiv preprint} \href{https://seoul-world-model-2.github.io/}{[Project Page]} \href{https://arxiv.org/abs/2612.05086}{[Paper]}}
+
+\cvpub{World Observer: Joint Actor-Observer Generation for Persistent World Modeling}
+  {\textbf{Hyunwook Choi}, Dahyun Chung, Hyunsung Kim, Siyoon Jin, Jinhyeok Choi, Junyoung Seo, Seungryong Kim}
+  {\textit{ICLR 2027 Submission} \href{https://cvlab-kaist.github.io/world-observer}{[Project Page]} \href{https://arxiv.org/abs/2610.02162}{[Paper]}}
+
+\cvpub{Speculative Forcing for Efficient Autoregressive Video Generation}
+  {\textbf{Hyunwook Choi}, Seungryong Kim, Dongyoon Han, Sangdoo Yun}
+  {\textit{ICLR 2027 Submission} \href{https://speculative-forcing.github.io/}{[Project Page]} \href{https://arxiv.org/abs/2610.22347}{[Paper]}}
+
+\cvpub{ME-World: Multi-Agent Egocentric World Model with Fine-Grained Embodied Interaction}
+  {Dahyun Chung, Siyoon Jin, \textbf{Hyunwook Choi}, Honggyu An, Junyoung Seo, Hyunsung Kim, Seung Wook Kim,\\ \small Seungryong Kim}
+  {\textit{ICLR 2027 Submission} \href{https://cvlab-kaist.github.io/ME-World}{[Project Page]} \href{https://arxiv.org/abs/2610.12299}{[Paper]}}
+
+\cvpub{Seoul World Model: Grounding World Simulation Models in a Real-World Metropolis}
+  {Junyoung Seo\textsuperscript{*}, \textbf{Hyunwook Choi}\textsuperscript{*}, Minkyung Kwon, Jinhyeok Choi, Siyoon Jin, Gayoung Lee, Junho Kim,\\ \small JoungBin Lee, Geonmo Gu, Dongyoon Han, Sangdoo Yun, Seungryong Kim, Jin-Hwa Kim}
+  {\textcolor{red}{\textbf{\textit{ECCV 2026 Oral}}}; \textbf{\textit{F2S@ICMLW 2026 Oral}} \href{https://seoul-world-model.github.io/}{[Project Page]} \href{https://arxiv.org/abs/2603.15583}{[Paper]}}
+
+\cvpub{MATRIX: Mask Track Alignment for Interaction-Aware Video Generation}
+  {Siyoon Jin, Seongchan Kim, Dahyun Chung, Jaeho Lee, \textbf{Hyunwook Choi}, Jisu Nam, Jiyoung Kim, Seungryong Kim}
+  {\textbf{\textit{ICLR 2026}} \href{https://cvlab-kaist.github.io/MATRIX/}{[Project Page]} \href{https://arxiv.org/abs/2510.07310}{[Paper]}}
+
+\cvpub{Referring Video Object Segmentation via Language-aligned Track Selection}
+  {Seongchan Kim, Woojeong Jin, Sangbeom Lim, Heeji Yoon, \textbf{Hyunwook Choi}, Seungryong Kim}
+  {\textbf{\textit{AdaptFM@ICMLW 2026}} \href{https://cvlab-kaist.github.io/SOLA/}{[Project Page]} \href{https://arxiv.org/abs/2412.01136}{[Paper]}}
+
+\cvpub{S4M: Boosting Semi-Supervised Instance Segmentation with Segment Anything Model}
+  {Heeji Yoon, Heeseong Shin, Eunbeen Hong, \textbf{Hyunwook Choi}, Hansang Cho, Daun Jeong, Seungryong Kim}
+  {\textbf{\textit{ICCV 2025}} \href{https://cvlab-kaist.github.io/S4M}{[Project Page]} \href{https://arxiv.org/abs/2504.05301}{[Paper]}}
+
+\section{Academic Services}
 \cvheadingstart
   \cvheading
-    {Seoul World Model: Grounding World Simulation Models in a Real-World Metropolis}{}
-    {Junyoung Seo*, \textbf{Hyunwook Choi}*, Minkyung Kwon, Jinhyeok Choi, Siyoon Jin, Gayoung Lee, Junho Kim,\\ JoungBin Lee, Geonmo Gu, Dongyoon Han, Sangdoo Yun, Seungryong Kim, Jin-Hwa Kim}{}
-
-  \textit{Arxiv preprint} \href{https://seoul-world-model.github.io/}{[Project Page]}
+    {Reviewer}{}
+    {ICLR 2027}{}
 \cvheadingend
-
 \cvheadingstart
   \cvheading
-    {MATRIX: Mask Track Alignment
-for Interaction-Aware Video Generation}{}
-    {Siyoon Jin, Seongchan Kim, Dahyun Chung, Jaeho Lee, \textbf{Hyunwook Choi}, Jisu Nam, Jiyoung Kim, Seungryong Kim}{}
-
-  \textbf{\textit{ICLR 2026}} \href{https://cvlab-kaist.github.io/MATRIX/}{[Project Page]}
-\cvheadingend
-
-\cvheadingstart
-  \cvheading
-    {README: Robust Error-Aware Digital Signature via Deep Watermarking Model}{}
-    {\textbf{Hyunwook Choi}, Sangyun Won, Daeyeon Hwang, Junhyeok Choi}{}
-
-  \textit{Arxiv preprint} \href{https://readme-2025.github.io}{[Project Page]}
-\cvheadingend
-
-\cvheadingstart
-  \cvheading
-    {S4M: Boosting Semi-Supervised Instance Segmentation with Segment Anything Model}{}
-    {Heeji Yoon\textsuperscript{*}, Heeseong Shin\textsuperscript{*}, Eunbeen Hong, \textbf{Hyunwook Choi}, Hansang Cho, Daun Jeong, Seungryong Kim}{}
-
-    \textbf{\textit{ICCV 2025}} \href{https://cvlab-kaist.github.io/S4M}{[Project Page]}
-    
-\cvheadingend
-\cvheadingstart
-  \cvheading
-    {Referring Video Object Segmentation via Language-aligned Track Selection}{}
-    {Seongchan Kim\textsuperscript{*}, Woojeong Jin\textsuperscript{*}, Sangbeom Lim\textsuperscript{*}, Heeji Yoon\textsuperscript{*}, \textbf{Hyunwook Choi}, Seungryong Kim}{}
-
-  \textit{Arxiv preprint} \href{https://cvlab-kaist.github.io/SOLA/}{[Project Page]}
-\cvheadingend
-
-
-
-
-\section{Project Experience}
-
-\cvheadingstart
-  \cvheading
-    {Small Korean VLM : AIKU Project [\href{https://github.com/AIKU-Official/aiku-25-1-Small-Korean-VLM}{Github}]}{}
-    {Co-Lead}{March 2025-June 2025}
-      \cvitemstart
-    \cvitem{Built a Korean-specific dataset and successfully trained the first under-1B parameter Korean VLM, outperforming other models of similar scale.}
+    {ICML 2026 Expo Talks and Panels}{}
+    {Speaker}{July 2026}
+  \cvitemstart
+    \cvitem{Presented at the ICML 2026 Expo Talks and Panels. \href{https://icml.cc/virtual/2026/75730}{[Talk Page]}}
   \cvitemend
 \cvheadingend
-\vspace{-10pt}
-\cvheadingstart
-  \cvheading
-    {NAIS : Educational App Development [\href{https://play.google.com/store/apps/details?id=com.naes.everychoice\&hl=ko\&pli=1}{Google Play}]}{}
-    {Product Manager}{March 2024-Feb 2025}
-      \cvitemstart
-    \cvitem{Led the product management team for an educational app by renowned Earth Science instructor, Jin-Hwan Na. Expanded downloads from 1.5K to over 5K and increased daily active users (DAU) to exceed 1K.}
-  \cvitemend
-\cvheadingend
-\vspace{-10pt}
-\cvheadingstart
-  \cvheading
-    {Tanghulu Maker : Game Development [\href{https://github.com/Eenrue/tanghulu-maker}{Github}]}{}
-    {Solo Game Developer}{Oct 2023–Dec 2023}
-      \cvitemstart
-    \cvitem{Independently designed and developed a game using Unity and C\#, achieving over 3K downloads.}
-  \cvitemend
-\cvheadingend
-
-\section{Service}
-\cvheadingstart
-  \cvheading
-    {AIKU: Deep Learning Society, Korea University}{}
-    {Delivered an internal lecture guiding Diffusion Models and Their Applications based on KAIST CS492(D).}{}
-\cvheadingend
-\vspace{-5pt}
-\cvheadingstart
-  \cvheading
-    {BRAIN: AI Society, Cyber Defence, Korea University}{}
-    {Delivered an internal lecture introducing Transformer architectures and attention mechanisms to members.}{} % transformer에 대해서 학우들에게 강의함
-\cvheadingend
-\vspace{5pt}
 
 \section{Honors and Awards}
 \cvitemstart
-    \cvitem{National Science \& Technology Scholarship (Ranked 1st in Department)} % 과에서 1등
+    \cvitem{National Science \& Technology Scholarship (Ranked 1st in Department)}
     \cvitem{Dean’s List, Korea University (Spring 2024, GPA: 4.5/4.5)}
     \cvitem{Semester High Honors, Korea University (Spring 2022, Fall 2022, Spring 2023, Fall 2023, Spring 2024, Fall 2024)}
     \cvitem{2nd Prize, Best Project, Korea University Deep Learning Association (Spring 2025)}
@@ -236,7 +215,7 @@ for Interaction-Aware Video Generation}{}
 \cvitemstart
     \cvitem{Programming: Python, C++}
     \cvitem{Deep Learning: Pytorch}
-    \cvitem{Game Engine: Unity}
+    \cvitem{Synthetic Engine: Carla}
 \cvitemend
 
 \section{International Experience}
