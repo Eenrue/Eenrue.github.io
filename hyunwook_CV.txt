@@ -120,7 +120,7 @@ My current research focuses on building video world models that are grounded, pe
     {Research Scientist Intern}{Jul 2026 – Nov 2026}
   \cvitemstart
     \cvitem{Mentors: \href{https://sangdooyun.github.io/}{Sangdoo Yun} and \href{https://dongyoonhan.github.io/}{Dongyoon Han}.}
-    \cvitem{Developed efficient autoregressive video/world generation methods for real-time world simulation, leading to \textit{Speculative Forcing for Efficient Autoregressive Video Generation} (ICLR 2027 Submission) and \textit{Seoul Drive Model} (CVPR 2027 Submission).}
+    \cvitem{Developed efficient autoregressive video/world generation methods for real-time world simulation, leading to \textit{Speculative Forcing for Efficient Autoregressive Video Generation} (ICLR 2027) and \textit{Seoul Drive Model} (CVPR 2027 Submission).}
   \cvitemend
 \cvheadingend
 
@@ -167,7 +167,7 @@ My current research focuses on building video world models that are grounded, pe
 
 \cvpub{Speculative Forcing for Efficient Autoregressive Video Generation}
   {\textbf{Hyunwook Choi}, Seungryong Kim, Dongyoon Han, Sangdoo Yun}
-  {\textit{ICLR 2027 Submission} \href{https://speculative-forcing.github.io/}{[Project Page]} \href{https://arxiv.org/abs/2610.22347}{[Paper]}}
+  {\textbf{\textit{ICLR 2027}} \href{https://speculative-forcing.github.io/}{[Project Page]} \href{https://arxiv.org/abs/2610.22347}{[Paper]}}
 
 \cvpub{ME-World: Multi-Agent Egocentric World Model with Fine-Grained Embodied Interaction}
   {Dahyun Chung, Siyoon Jin, \textbf{Hyunwook Choi}, Honggyu An, Junyoung Seo, Hyunsung Kim, Seung Wook Kim,\\ \small Seungryong Kim}
