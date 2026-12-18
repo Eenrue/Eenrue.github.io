@@ -163,11 +163,11 @@ My current research focuses on building video world models that are grounded, pe
 
 \cvpub{World Observer: Joint Actor-Observer Generation for Persistent World Modeling}
   {\textbf{Hyunwook Choi}, Dahyun Chung, Hyunsung Kim, Siyoon Jin, Jinhyeok Choi, Junyoung Seo, Seungryong Kim}
-  {\textit{ICLR 2027 Submission} \href{https://cvlab-kaist.github.io/world-observer}{[Project Page]} \href{https://arxiv.org/abs/2610.02162}{[Paper]}}
+  {\textit{CVPR 2027 Submission} \href{https://cvlab-kaist.github.io/world-observer}{[Project Page]} \href{https://arxiv.org/abs/2610.02162}{[Paper]}}
 
 \cvpub{ME-World: Multi-Agent Egocentric World Model with Fine-Grained Embodied Interaction}
   {Dahyun Chung, Siyoon Jin, \textbf{Hyunwook Choi}, Honggyu An, Junyoung Seo, Hyunsung Kim, Seung Wook Kim,\\ \small Seungryong Kim}
-  {\textit{ICLR 2027 Submission} \href{https://cvlab-kaist.github.io/ME-World}{[Project Page]} \href{https://arxiv.org/abs/2610.12299}{[Paper]}}
+  {\textit{CVPR 2027 Submission} \href{https://cvlab-kaist.github.io/ME-World}{[Project Page]} \href{https://arxiv.org/abs/2610.12299}{[Paper]}}
 
 \cvpub{Speculative Forcing for Efficient Autoregressive Video Generation}
   {\textbf{Hyunwook Choi}, Seungryong Kim, Dongyoon Han, Sangdoo Yun}
